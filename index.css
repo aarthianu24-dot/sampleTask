@@ -1,0 +1,37 @@
+body {
+  background: #061421;
+  color: #eafaff;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #0b2032;
+  border-bottom: 1px solid #16455d;
+}
+
+.text-info {
+  color: #4de2ff !important;
+}
+
+.btn-info {
+  background: #36d9f2;
+  border: none;
+  color: #062033;
+  font-weight: bold;
+}
+
+.water-card {
+  height: 100%;
+  padding: 28px 20px;
+  border: 1px solid #17627b;
+  border-radius: 18px;
+  background: linear-gradient(
+    145deg, #102a40, #091a2b
+  );
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.water-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 24px #12bfe455;
+}
